@@ -5,7 +5,8 @@ if (!is_logged_in()) redirect('login.php');
 $pageTitle = 'Services';
 include __DIR__ . '/includes/header.php';
 ?>
-<section class="page-hero"><span class="eyebrow red">HERE TO SUPPORT YOU</span><h1>Student services</h1><p>Find the right support for your academic and campus needs.</p></section>
+<link rel="stylesheet" href="assets/css/polish.css">
+<section class="page-hero"><span class="eyebrow red">HERE TO SUPPORT YOU</span><h1>Student services</h1><p>Find the right support for your academic and campus needs.</p><a class="btn btn-red" href="appointments.php">Book an appointment <span>→</span></a></section>
 <section class="service-list section-pad">
   <article class="service-row"><div class="service-index">01</div><div><h2>IT &amp; software support</h2><p>Get help with campus Wi-Fi, student portal access, learning platforms and laboratory software.</p></div><span class="service-symbol">⌘</span></article>
   <article class="service-row"><div class="service-index">02</div><div><h2>Academic support</h2><p>Find guidance about module enrolment, class timetables, lecturer information and academic enquiries.</p></div><span class="service-symbol">▤</span></article>

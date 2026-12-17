@@ -8,10 +8,9 @@ FEATURES
 - Student login/logout
 - Weekly timetable
 - Admin timetable management (add, edit, delete)
+- Appointment booking (book, view, cancel)
+- Remember me (stays signed in for 30 days)
 - MySQL database with password hashing and prepared statements
-
-IMPORTANT SUBJECT EXCLUSION
-CMT10503 — Basic of Linear Algebra and Calculus — is intentionally excluded from the sample timetable. The admin form also blocks adding this subject code.
 
 REQUIREMENTS
 - XAMPP (Apache + MySQL)
@@ -29,15 +28,14 @@ INSTALLATION
    (The SQL creates the msu_student_portal database and sample timetable.)
 6. Open this address once:
    http://localhost/msu_student_portal/setup_admin.php
-7. The page creates the first administrator account. Immediately delete
+7. Choose a password to create the administrator account. Immediately delete
    setup_admin.php from the project folder after it runs.
 8. Open the website:
    http://localhost/msu_student_portal/
 
 ADMIN LOGIN
 Email: admin@msu.local
-Password: Admin123!
-Change this password before using the project beyond a classroom demonstration.
+Password: the one you chose in setup_admin.php
 After login, choose "Manage Timetable" in the navigation.
 
 STUDENT ACCOUNT
@@ -55,7 +53,7 @@ TIMETABLE NOTES
 The sample schedule was transcribed from the timetable image provided. Some entries in the image are small, so verify room names, lecturer spellings and exact class times against your official timetable before submission. The timetable is sample data and may be edited by the administrator.
 
 SECURITY / PROJECT SCOPE
-This is an introductory classroom project, not a production university system. Use HTTPS, stronger account recovery, persistent remember-me tokens, role-management controls, audit logs and additional security review before any real deployment.
+This is an introductory classroom project, not a production university system. Use HTTPS, stronger account recovery, stronger remember-me tokens, role-management controls, audit logs and additional security review before any real deployment.
 
 
 UPDATED NAVIGATION
@@ -69,4 +67,4 @@ LOGIN FLOW (UPDATED)
 4. Admin accounts open the timetable management page after sign-in.
 5. Log out returns to the Login page.
 
-IMPORTANT: Replace your existing C:\xampp\htdocs\msu_student_portal folder with this new folder. Keep the folder name exactly msu_student_portal. The database does not need to be imported again if it is already set up.
+IMPORTANT: Replace your existing C:\xampp\htdocs\msu_student_portal folder with this new folder. Keep the folder name exactly msu_student_portal. Import database.sql again once to add the appointments table.

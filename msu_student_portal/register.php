@@ -26,6 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $pageTitle = 'Student registration';
 include __DIR__ . '/includes/header.php';
 ?>
+<link rel="stylesheet" href="assets/css/polish.css">
 <section class="auth-layout"><div class="auth-aside"><span class="eyebrow">WELCOME TO MSU</span><h1>Start your<br><em>next chapter.</em></h1><p>Create your student portal account to access your campus information.</p><div class="aside-mark">MSU<span>STUDENT PORTAL</span></div></div><div class="auth-panel"><span class="eyebrow red">NEW STUDENT ACCOUNT</span><h2>Create account</h2><p class="muted">Enter your details below to register.</p>
 <?php foreach ($errors as $e): ?><div class="alert error"><?= e($e) ?></div><?php endforeach; ?>
 <form method="post" class="form-stack"><?= csrf_field() ?>

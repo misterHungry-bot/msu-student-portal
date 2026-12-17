@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/db.php';
+require_once __DIR__ . '/includes/functions.php';
+setcookie('remember', '', time() - 3600, '/'); // forget "Remember me"
 $_SESSION = [];
 if (ini_get('session.use_cookies')) {
     $p = session_get_cookie_params();

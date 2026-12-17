@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('form').forEach(form => {
     form.addEventListener('submit', () => {
       const button = form.querySelector('button[type="submit"]');
-      if (button && !form.querySelector('[name="action"][value="delete"]')) {
+      if (button && !form.querySelector('[name="action"][value="delete"], [name="action"][value="cancel"]')) {
         button.classList.add('is-loading');
       }
     });

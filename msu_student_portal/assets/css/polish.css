@@ -1,0 +1,51 @@
+/* Extra styling loaded after the main stylesheet. Delete this file to undo it. */
+body { background: radial-gradient(circle at 8% 12%, rgba(184,30,70,.14), transparent 32rem), radial-gradient(circle at 95% 60%, rgba(184,30,70,.12), transparent 34rem), #fbf3f5; background-attachment: fixed; }
+
+/* Buttons */
+body .btn { border-radius: 999px; transition: transform .25s, box-shadow .25s; }
+body .btn:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(123,15,46,.3); }
+
+/* Login and register */
+body .auth-layout { border-radius: 28px; overflow: hidden; box-shadow: 0 30px 70px rgba(84,12,36,.22); }
+body .auth-aside { background: linear-gradient(160deg, rgba(48,10,24,.94), rgba(150,22,60,.72)), url('../images/msu-campus.jpg') center/cover; }
+body .auth-panel { background: #f7f4f6; }
+body .auth-panel input:not([type=checkbox]) { background: #f7f4f6; border: 1px solid transparent; border-radius: 14px; box-shadow: inset 4px 4px 9px #e0d7dc, inset -4px -4px 9px #fff; }
+body .auth-panel input:not([type=checkbox]):focus { outline: none; border-color: #b81e46; }
+body .auth-panel .btn { box-shadow: 7px 7px 16px #ddd1d7, -7px -7px 16px #fff; }
+body .login-symbol { background: #f7f4f6; box-shadow: 7px 7px 15px #ddd1d7, -7px -7px 15px #fff; }
+
+/* Page banners */
+body .page-hero { background: linear-gradient(120deg, #3a0e1f, #8f1638 70%, #b81e46); color: #fff; border-radius: 24px; margin: 24px auto 0; width: min(1650px, 92%); box-sizing: border-box; padding: 48px clamp(24px, 5vw, 80px); box-shadow: 0 20px 45px rgba(84,12,36,.22); }
+body .page-hero h1, body .page-hero p, body .page-hero .eyebrow, body .page-hero .timetable-legend { color: #fff; }
+body .page-hero .btn { background: #fff; color: #8f1638; }
+
+/* Home */
+body .hero { border-radius: 28px; overflow: hidden; }
+body .hero-photo img { transition: transform 1.2s; }
+body .hero:hover .hero-photo img { transform: scale(1.06); }
+body .hero-stamp { border-radius: 16px; box-shadow: 0 14px 30px rgba(0,0,0,.25); }
+
+/* Cards */
+body .feature-card, body .service-row, body .class-card, body .admin-form-panel, body .admin-records { background: #fff; border-radius: 20px; box-shadow: 0 12px 30px rgba(84,12,36,.1); transition: transform .3s, box-shadow .3s; }
+body .feature-card { border-top: 5px solid #b81e46; }
+body .feature-card:hover, body .service-row:hover, body .class-card:hover { transform: translateY(-8px); box-shadow: 0 22px 45px rgba(84,12,36,.2); }
+body .admin-form-panel, body .admin-records { padding: 28px; }
+body .service-row { padding-left: 28px; padding-right: 28px; margin-bottom: 18px; }
+body .feature-icon, body .service-symbol { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #b81e46, #7b0f2e); color: #fff; }
+body .callout { background: linear-gradient(120deg, #3a0e1f, #8f1638); color: #fff; border-radius: 24px; }
+body .callout h2, body .callout p, body .callout .eyebrow { color: #fff; }
+
+/* Tables */
+body .table-wrap { border-radius: 16px; overflow-x: auto; }
+body .table-wrap th { background: #8f1638; color: #fff; }
+body .table-wrap tbody tr:hover { background: #fdf0f3; }
+
+/* Gentle fade in */
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+body .hero, body .page-hero, body .auth-layout, body .intro-grid { animation: rise .7s ease both; }
+@media (prefers-reduced-motion: reduce) { body * { animation: none !important; transition: none !important; } }
+
+/* Small layout fixes */
+body .feature-icon { display: grid; }
+body .page-hero .btn { margin-top: 20px; }
+body .callout .btn { background: #fff; color: #8f1638; }
